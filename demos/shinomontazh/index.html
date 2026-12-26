@@ -281,6 +281,24 @@
     .wheel-roll { animation: none; }
     html { scroll-behavior: auto; }
   }
+
+  @media (max-width: 719px) {
+    .hero h1 { font-size: min(14vw, 72px); max-width: 100%; line-height: .96; }
+    .wheel-stage { opacity: .28; }
+    .radii, .slots {
+      display: grid;
+      margin: 0;
+      padding: 0;
+      overflow: visible;
+    }
+    .radii { grid-template-columns: repeat(auto-fit, minmax(54px, 1fr)); }
+    .chip span { min-width: 0; width: min(100%, 62px); height: auto; aspect-ratio: 1; margin: auto; padding: 0; }
+    .slots { grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+    .day { min-width: 0; }
+    .day h3 small { display: inline; margin-left: .5em; }
+    .times { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .times button { padding: 10px 0; min-height: 44px; }
+  }
 </style>
 </head>
 <body>
